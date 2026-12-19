@@ -18,16 +18,11 @@
 
 ## 🧩 Systems I have built
 
-| System | What it covers |
-|---|---|
-| 🏋️ **Gym & club management** | Multi-club (multi-tenant) platform: members, fees, lockers, shop, canteen, finance, fingerprint access. Django REST, React, PostgreSQL. |
-| 🖨️ **Printing press MIS** | Orders, jobs, accounts and reports for a printing business |
-| 🛒 **Online shop** | Catalog, cart, orders and stock |
-| 📦 **Pack delivery** | Parcel intake, tracking and delivery management |
-| 🍽️ **Restaurant system** | Orders, tables and daily accounts |
-| 🏭 **Company stock MIS** | Inventory, purchases and stock reports |
+**🏋️ Gym and club management.** One platform for many clubs: members, fees, lockers, shop, canteen, finance and fingerprint access. Built with Django REST, React and PostgreSQL.
 
-Client work is private, so the code is not public. The libraries below are small, tested, open-source tools for common needs in Afghan software: Persian/Dari digits, Afghan afghani (AFN) money and the Jalali calendar.
+**Also:** 🖨️ printing press · 🛒 online shop · 📦 pack delivery · 🍽️ restaurant · 🏭 company stock
+
+Client work is private, so this code is not public. The projects below are open.
 
 ## 🚀 What I can build for you
 
@@ -51,11 +46,12 @@ Have a project or an idea? I turn it into a working product, from first sketch t
 
 | Project | What it does |
 |---|---|
-| [afn-format](https://github.com/AukTo1380/afn-format) | Safe Afghan afghani (AFN) money formatting, no floating-point errors |
-| [jalali-date-lite](https://github.com/AukTo1380/jalali-date-lite) | Jalali (Solar Hijri) date converter with Afghan month names |
+| [**shop-microservices**](https://github.com/AukTo1380/shop-microservices) | Shop backend with two services (Django + PostgreSQL, Node.js + MongoDB) in Docker. Never oversells, and a double click never creates two orders |
+| [afn-format](https://github.com/AukTo1380/afn-format) | Format and read Afghan afghani (AFN) amounts without floating-point errors |
+| [jalali-date-lite](https://github.com/AukTo1380/jalali-date-lite) | Convert and read Jalali (Solar Hijri) dates, with Afghan month names |
 | [persian-digits](https://github.com/AukTo1380/persian-digits) | Persian/Dari digit conversion and thousand separators |
 
-All three: zero dependencies, TypeScript types, automated tests on Node 18, 20 and 22.
+Every project has automated tests. The three libraries have no dependencies and include TypeScript types.
 
 ## 🛠️ Tech stack
 
