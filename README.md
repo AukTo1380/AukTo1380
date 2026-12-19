@@ -10,6 +10,10 @@
   Bachelor's student at <b>Kabul Polytechnic University</b> · I build management systems (MIS) for real businesses · <b>30+ repositories</b>, most of them private client work
 </p>
 
+<p align="center">
+  <a href="https://aukto1380.github.io"><b>Visit my website →</b></a>
+</p>
+
 ---
 
 ## 🧩 Systems I have built
