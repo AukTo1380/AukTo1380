@@ -25,8 +25,6 @@
 
 Client work is private, so the code is not public. The libraries below are small, tested, open-source tools for common needs in Afghan software: Persian/Dari digits, Afghan afghani (AFN) money and the Jalali calendar.
 
-<p align="center"><img src="assets/neural-divider.svg" alt="" width="100%" /></p>
-
 ## 🚀 What I can build for you
 
 | Service | Examples |
@@ -54,8 +52,6 @@ Have a project or an idea? I turn it into a working product, from first sketch t
 | [persian-digits](https://github.com/AukTo1380/persian-digits) | Persian/Dari digit conversion and thousand separators |
 
 All three: zero dependencies, TypeScript types, automated tests on Node 18, 20 and 22.
-
-<p align="center"><img src="assets/neural-divider.svg" alt="" width="100%" /></p>
 
 ## 🛠️ Tech stack
 
@@ -88,13 +84,3 @@ All three: zero dependencies, TypeScript types, automated tests on Node 18, 20 a
 
 **Architecture**  
 REST APIs · Microservices · Multi-tenant SaaS
-
-## 🐍 Contributions
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AukTo1380/AukTo1380/output/github-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/AukTo1380/AukTo1380/output/github-snake.svg" />
-  <img alt="Contribution snake" src="https://raw.githubusercontent.com/AukTo1380/AukTo1380/output/github-snake.svg" />
-</picture>
-
-<p align="center"><img src="assets/neural-footer.svg" alt="" width="100%" /></p>
