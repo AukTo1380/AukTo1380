@@ -23,7 +23,7 @@
 | 🍽️ **Restaurant system** | Orders, tables and daily accounts |
 | 🏭 **Company stock MIS** | Inventory, purchases and stock reports |
 
-Client work is private, so the code is not public. The libraries below are small, tested tools I extracted from the same projects: Persian/Dari UI, Afghan afghani (AFN) money and the Jalali calendar.
+Client work is private, so the code is not public. The libraries below are small, tested, open-source tools for common needs in Afghan software: Persian/Dari digits, Afghan afghani (AFN) money and the Jalali calendar.
 
 ## 🚀 What I can build for you
 
