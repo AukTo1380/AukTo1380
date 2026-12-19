@@ -1,26 +1,29 @@
-<img src="Developer activity-amico.png" alt="Banner" width="100%" />
+<p align="center">
+  <img src="assets/header.svg" alt="Hussain, Full-Stack Developer" width="100%" />
+</p>
 
-<div align="center">
+<p align="center">
+  <img src="assets/tech-marquee.svg" alt="Technologies" width="100%" />
+</p>
 
-# Hi, I'm Hussain 👋
-
-**Software engineer · Kabul, Afghanistan 🇦🇫**
-
-Bachelor's student at Kabul Polytechnic University. I build management systems (MIS) for real businesses.
-
-</div>
+<p align="center">
+  Bachelor's student at <b>Kabul Polytechnic University</b> · I build management systems (MIS) for real businesses · <b>30+ repositories</b>, most of them private client work
+</p>
 
 ---
 
-## 🧩 What I build
+## 🧩 Systems I have built
 
-| Area | Description |
+| System | What it covers |
 |---|---|
-| 🏋️ Gym & club management | Multi-club (multi-tenant) platform: members, fees, lockers, shop, canteen, finance, fingerprint access |
-| 🛒 Shop & stock systems | Sales, inventory and reports |
-| 🍽️ Restaurant & delivery tools | Orders, accounts and tracking |
+| 🏋️ **Gym & club management** | Multi-club (multi-tenant) platform: members, fees, lockers, shop, canteen, finance, fingerprint access. Django REST, React, PostgreSQL. |
+| 🖨️ **Printing press MIS** | Orders, jobs, accounts and reports for a printing business |
+| 🛒 **Online shop** | Catalog, cart, orders and stock |
+| 📦 **Pack delivery** | Parcel intake, tracking and delivery management |
+| 🍽️ **Restaurant system** | Orders, tables and daily accounts |
+| 🏭 **Company stock MIS** | Inventory, purchases and stock reports |
 
-Most of my client work is private. The public repositories below are small, tested libraries I extracted from real needs: Persian/Dari UI, Afghan afghani (AFN) money and the Jalali calendar.
+Client work is private, so the code is not public. The libraries below are small, tested tools I extracted from the same projects: Persian/Dari UI, Afghan afghani (AFN) money and the Jalali calendar.
 
 ## 📦 Open-source projects
 
