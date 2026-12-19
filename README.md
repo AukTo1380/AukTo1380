@@ -1,9 +1,9 @@
 <p align="center">
-  <img src="assets/header.svg" alt="Hussain, Full-Stack Developer" width="100%" />
+  <img src="assets/header.svg?v=3" alt="Hussain, Full-Stack Developer" width="100%" />
 </p>
 
 <p align="center">
-  <img src="assets/tech-marquee.svg" alt="Technologies" width="100%" />
+  <img src="assets/tech-marquee.svg?v=3" alt="Technologies" width="100%" />
 </p>
 
 <p align="center">
