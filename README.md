@@ -25,6 +25,24 @@
 
 Client work is private, so the code is not public. The libraries below are small, tested tools I extracted from the same projects: Persian/Dari UI, Afghan afghani (AFN) money and the Jalali calendar.
 
+## 🚀 What I can build for you
+
+| Service | Examples |
+|---|---|
+| 🌐 **Web apps & dashboards** | Admin panels, customer portals, reports, landing pages (React, Next.js, TypeScript) |
+| ⚙️ **Backend & APIs** | REST APIs, authentication, roles and permissions (Django REST, Node.js; PostgreSQL, MongoDB) |
+| 📱 **Mobile apps** | Android and iOS apps for shops, delivery, gyms and services |
+| 🤖 **AI & automation** | Chatbots, AI assistants over your own documents, smart search, workflow automation |
+| 💬 **Telegram & WhatsApp bots** | Orders, notifications, customer support, payment reminders |
+| 🛍️ **E-commerce & POS** | Online shops, cashier screens, stock, invoices, AFN money handled safely |
+| 🖥️ **Desktop apps** | Offline-friendly tools for shops and offices |
+| 🔌 **Hardware integration** | Fingerprint devices, barcode and receipt printers |
+| 📄 **Reports & printing** | PDF invoices, receipts and print-ready reports |
+| 🌍 **Persian / Dari / RTL** | Right-to-left interfaces, Jalali calendar, Afghan month names |
+| ☁️ **DevOps** | Docker, AWS, Nginx, CI/CD, backups and monitoring |
+
+Have a project or an idea? I turn it into a working product, from first sketch to deployment.
+
 ## 📦 Open-source projects
 
 | Project | What it does |
