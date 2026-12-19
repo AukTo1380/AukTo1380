@@ -67,12 +67,7 @@ All three: zero dependencies, TypeScript types, automated tests on Node 18, 20 a
 **Architecture**  
 REST APIs · Microservices · Multi-tenant SaaS
 
-## 📊 GitHub stats
-
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=AukTo1380&show_icons=true&hide_border=true&count_private=true" alt="GitHub stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AukTo1380&layout=compact&hide_border=true" alt="Top languages" />
-</p>
+## 🐍 Contributions
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AukTo1380/AukTo1380/output/github-snake-dark.svg" />
